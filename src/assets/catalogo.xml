@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<productos>
+  <producto>
+    <id>2</id>
+    <name>mouse</name>
+    <price>300</price>
+    <descripcion>Mouse gamer alta sensibilidad</descripcion>
+    <imagen>mouseg.jpeg</imagen>
+  </producto>
+
+  <producto>
+    <id>3</id>
+    <name>teclado</name>
+    <price>500</price>
+    <descripcion>Teclado gamer de alta calidad</descripcion>
+    <imagen>tecladog.jpeg</imagen>
+  </producto>
+
+  <producto>
+    <id>4</id>
+    <name>monitor</name>
+    <price>1000</price>
+    <descripcion>120Hz 27 pulgadas</descripcion>
+    <imagen>monitor.jpeg</imagen>
+  </producto>
+
+  <producto>
+    <id>5</id>
+    <name>tarjeta grafica</name>
+    <price>4000</price>
+    <descripcion>nvidia rtx 3050 6gb</descripcion>
+    <imagen>rtx.jpeg</imagen>
+  </producto>
+
+  <producto>
+    <id>6</id>
+    <name>gabinete</name>
+    <price>900</price>
+    <descripcion>Gabinete gamer 35x20x47</descripcion>
+    <imagen>gabinete.webp</imagen>
+  </producto>
+</productos>
